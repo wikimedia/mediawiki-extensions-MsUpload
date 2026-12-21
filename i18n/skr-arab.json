@@ -1,0 +1,24 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"msu-desc": "ہک فائل یا ہک ویلے کئی فائلاں آسانی نال چاڑھݨ ݙیندا ہے",
+	"msu-button-title": "فائلاں چݨو",
+	"msu-insert-link": "لنک داخل کرو",
+	"msu-insert-gallery": "سارے گیلری دے طور تے داخل کرو",
+	"msu-insert-files": "سارے فائلاں دے طور تے داخل کرو",
+	"msu-insert-links": "سارے لنک دے طور تے داخل کرو",
+	"msu-insert-image": "تصویر دے طور تے داخل کرو",
+	"msu-insert-video": "ویڈیو داخل کرو",
+	"msu-cancel-upload": "چاڑھݨ منسوخ کرو",
+	"msu-continue": "وت وی جاری رکھو؟",
+	"msu-clean-all": "لسٹ صاف کرو",
+	"msu-ext-not-allowed": "صرف اڳلیاں فائل {{PLURAL:$1|قسم دی اجازت ہے|قسماں دی اجازت ہے}}:",
+	"msu-upload-this": "ایہ فائل چاڑھو",
+	"msu-upload-all": "ساریاں فائلاں چاڑھو",
+	"msu-upload-good": "$2 {{PLURAL:$2|فائل|فائلاں}} وچوں $1 چاڑھو",
+	"msu-dropzone": "فائلاں اتھاں سٹو",
+	"msu-comment": "MsUpload نال چاڑھی ڳئی فائل"
+}
